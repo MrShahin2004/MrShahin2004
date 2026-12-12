@@ -30,6 +30,3 @@
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white)
 ![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-4D6BFE?style=for-the-badge&logo=deepseek&logoColor=white)
-<a href="https://github.com/NousResearch/hermes-agent">
-  <img src="https://raw.githubusercontent.com/NousResearch/hermes-agent/main/assets/nous-girl-black.svg" height="28" alt="Nous Girl">
-</a>

@@ -24,7 +24,6 @@
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DD0031?style=for-the-badge&logo=redis&logoColor=white)
-![PowerShell](https://img.shields.io/badge/PowerShell-146FBF?style=for-the-badge&logo=powershell&logoColor=white)
 
 <h3>Agents I use:</h3>
 

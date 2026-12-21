@@ -27,6 +27,6 @@
 
 <h3>Agents I use:</h3>
 
-![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
+![Antigravity](https://img.shields.io/badge/Antigravity-05BD67?style=for-the-badge&logo=google&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white)
 ![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-5686FE?style=for-the-badge&logo=deepseek&logoColor=white)

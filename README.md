@@ -29,4 +29,4 @@
 
 ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white)
 ![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white)
-![DeepSeek Harness](https://img.shields.io/badge/DeepSeek-5686FE?style=for-the-badge&logo=deepseek&logoColor=white)
+![DeepSeek Harness](https://img.shields.io/badge/DeepSeek_Harness-5686FE?style=for-the-badge&logo=deepseek&logoColor=white)
